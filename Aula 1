@@ -1,0 +1,8 @@
+dia = str(input("digite o dia da semana: "))
+cargo = str(input("digite seu cargo: "))
+
+if dia == "segunda" or "terça" or "quarta" or "quinta" or "sexta" or "sabado":
+  if cargo == "analista" or "estagiario" or "gerente":
+    print("acesso liberado")
+else:
+  print("acesso negado")
